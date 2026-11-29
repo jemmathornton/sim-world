@@ -1,7 +1,7 @@
 // Built by tools/admin_data.py for the Admin pages (js/sections.js, 23 Oct). Don't edit this file.
 // For Jemma's PC only: never upload this file if the site goes online (it holds her to-dos and admin notes).
 window.ADMIN = {
-"made": "2026-11-23",
+"made": "2026-11-29",
 "refresh": [
 {
 "when": "13 Oct 2026 18:27",
@@ -353,6 +353,19 @@ window.ADMIN = {
 "new": 0,
 "favourites": 2147,
 "downloads": 20675,
+"comments": 51
+},
+{
+"when": "29 Nov 2026 17:26",
+"ok": false,
+"linked": [],
+"notes": [
+"stopped before it finished"
+],
+"listed": 267,
+"new": 0,
+"favourites": 2155,
+"downloads": 20775,
 "comments": 51
 }
 ],
@@ -2390,7 +2403,7 @@ window.ADMIN = {
 ]
 },
 "maps": {
-"checked": "2026-11-23",
+"checked": "2026-11-29",
 "news": []
 }
 };
