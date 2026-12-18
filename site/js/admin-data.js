@@ -1,7 +1,7 @@
 // Built by tools/admin_data.py for the Admin pages (js/sections.js, 23 Oct). Don't edit this file.
 // For Jemma's PC only: never upload this file if the site goes online (it holds her to-dos and admin notes).
 window.ADMIN = {
-"made": "2026-11-29",
+"made": "2026-12-18",
 "refresh": [
 {
 "when": "13 Oct 2026 18:27",
@@ -357,6 +357,19 @@ window.ADMIN = {
 },
 {
 "when": "29 Nov 2026 17:26",
+"ok": true,
+"linked": [],
+"notes": [
+"Couldn't record the new version in Jemma's Journals: recorded, but the push failed: To https://github.com/jemmathornton/jemmas-journals.git; ! [rejected]        main -> main (non-fast-forward); error: failed to push some refs to 'https://github.com/jemmathornton/jemmas-journals.git'; hint: Updates were rejected because the tip of your current branch is behind; hint: its remote counterpart. If you want to integrate the remote changes,; hint: use 'git pull' before pushing again.; hint: See the 'Note about fast-forwards' in 'git push --help' for details."
+],
+"listed": 267,
+"new": 0,
+"favourites": 2155,
+"downloads": 20775,
+"comments": 51
+},
+{
+"when": "18 Dec 2026 15:57",
 "ok": false,
 "linked": [],
 "notes": [
@@ -364,8 +377,8 @@ window.ADMIN = {
 ],
 "listed": 267,
 "new": 0,
-"favourites": 2155,
-"downloads": 20775,
+"favourites": 2178,
+"downloads": 20972,
 "comments": 51
 }
 ],
@@ -2403,7 +2416,7 @@ window.ADMIN = {
 ]
 },
 "maps": {
-"checked": "2026-11-29",
+"checked": "2026-12-18",
 "news": []
 }
 };
