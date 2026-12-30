@@ -396,8 +396,9 @@ window.ADMIN = {
 "ok": false,
 "linked": [],
 "notes": [
-"stopped before it finished",
-"5 uploads couldn't be fetched this time and keep last week's numbers"
+"5 uploads couldn't be fetched this time and keep last week's numbers",
+"Couldn't record the new version in Jemma's Journals: recorded, but the push failed: To https://github.com/jemmathornton/jemmas-journals.git; ! [rejected]        main -> main (non-fast-forward); error: failed to push some refs to 'https://github.com/jemmathornton/jemmas-journals.git'; hint: Updates were rejected because the tip of your current branch is behind; hint: its remote counterpart. If you want to integrate the remote changes,; hint: use 'git pull' before pushing again.; hint: See the 'Note about fast-forwards' in 'git push --help' for details.",
+"4 uploads couldn't be fetched this time and keep last week's numbers"
 ],
 "listed": 267,
 "new": 0,
